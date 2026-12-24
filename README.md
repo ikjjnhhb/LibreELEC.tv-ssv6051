@@ -1,16 +1,9 @@
+# ALL THE WORK IS DONE IN STABLE 12.2
+## LibreELEC TEAM DID NOT BUILD THE IMAGES FOR RK3328 BOARDS AT 13 SO, SUPPORT FOR SSV WILL BE ADDED WHEN 13 WILL BE SUPPORTED FOR RK3328 SO I CAN TEST PATCHES.
+
 # LibreELEC
 
 LibreELEC is a 'Just enough OS' Linux distribution for the award-winning [Kodi](https://kodi.tv) software on popular mediacentre hardware. Further information on the project can be found on the [LibreELEC website](https://libreelec.tv).
-
-**Documentation**
-
-- [CONTRIBUTING.md](CONTRIBUTING.md) — how to report issues and submit pull requests
-- [STANDARDS.md](STANDARDS.md) — coding standards for build scripts and package files
-- [packages/README.md](packages/README.md) — detailed guide to `package.mk` structure and variables
-
-**Issues & Support**
-
-Please ask questions in the [LibreELEC forum: Help & Support](https://forum.libreelec.tv/forum-3.html) or ask a member of project staff in the #libreelec IRC channel on Libera.Chat. Please report bugs via [GitHub Issues](https://github.com/LibreELEC/LibreELEC.tv/issues).
 
 **Donations**
 
