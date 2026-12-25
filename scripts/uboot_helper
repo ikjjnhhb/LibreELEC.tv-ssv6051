@@ -359,6 +359,10 @@ devices = \
         'dtb': 'rk3328-rock64.dtb',
         'config': 'rock64-rk3328_defconfig'
       },
+      'mx9max': {
+        'dtb': 'rk3328-mx9max.dtb',
+        'config': 'evb-rk3328_defconfig'
+      },
     },
     'RK3399': {
       'hugsun-x99': {
